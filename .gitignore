@@ -1,0 +1,13 @@
+.crate
+.idea
+.vscode
+CMakeLists.txt
+_start*IDE.*
+venv
+self
+build-*
+modules
+install
+*.log
+*.pyc
+*__pycache__*
